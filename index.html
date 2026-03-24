@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secretaria Municipal de Educação | Barão do Triunfo - RS</title>
+    <meta name="description" content="Portal oficial da Secretaria Municipal de Educação de Barão do Triunfo. Acompanhe notícias, editais e serviços.">
+    
+    <!-- Google Fonts: Inter (Body) & Outfit (Headings) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Phosphor Icons: Minimalist & beautiful icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    
+    <!-- Core Styles -->
+    <link rel="stylesheet" href="assets/css/tokens.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+    
+    <!-- Component Styles -->
+    <link rel="stylesheet" href="assets/css/components/navbar.css">
+    <link rel="stylesheet" href="assets/css/components/hero.css">
+    <link rel="stylesheet" href="assets/css/components/sections.css">
+    <link rel="stylesheet" href="assets/css/components/cards.css">
+    <link rel="stylesheet" href="assets/css/components/footer.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="nav-brand">
+                <div class="brand-logo">
+                    <i class="ph-fill ph-student"></i>
+                </div>
+                <div class="brand-text">
+                    <span class="brand-title">Educação</span>
+                    <span class="brand-subtitle">Barão do Triunfo • RS</span>
+                </div>
+            </a>
+            
+            <nav class="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#" class="nav-link active">Início</a></li>
+                    <li><a href="#" class="nav-link">A Secretaria</a></li>
+                    <li><a href="#" class="nav-link">Rede Escolar</a></li>
+                    <li><a href="#" class="nav-link">Editais e Documentos</a></li>
+                </ul>
+            </nav>
+            
+            <div class="nav-actions">
+                <a href="#" class="btn btn-primary btn-sm">Portal Acadêmico</a>
+                <button class="mobile-toggle" aria-label="Menu">
+                    <i class="ph ph-list"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section with Glassmorphism and modern structure -->
+        <section class="hero">
+            <div class="hero-background"></div>
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="badge">Gestão 2024-2028</span>
+                    <h1 class="hero-title">Construindo cidadania através do <span class="highlight">Conhecimento</span></h1>
+                    <p class="hero-description">Bem-vindo ao portal da Educação de Barão do Triunfo. Acesso unificado a informações escolares, editais e serviços para a nossa comunidade civil.</p>
+                    <div class="hero-buttons">
+                        <a href="#noticias" class="btn btn-primary">Últimas Notícias</a>
+                        <a href="#escolas" class="btn btn-secondary">
+                            <i class="ph ph-buildings"></i> Ver Escolas
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-graphics">
+                    <!-- Glassmorphism Stats Card -->
+                    <div class="glass-card main-stats">
+                        <div class="stat-item">
+                            <i class="ph-fill ph-chalkboard-teacher"></i>
+                            <div>
+                                <strong>Professores</strong>
+                                <span>Rede Municipal Capacitada</span>
+                            </div>
+                        </div>
+                        <div class="stat-item mt-md">
+                            <i class="ph-fill ph-graduation-cap"></i>
+                            <div>
+                                <strong>Alunos</strong>
+                                <span>Educação Infantil e Ensino Fundamental</span>
+                            </div>
+                        </div>
+                        <div class="stat-item mt-md">
+                            <i class="ph-fill ph-bus"></i>
+                            <div>
+                                <strong>Transporte</strong>
+                                <span>Cobertura Rural e Urbana</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Quick Access Links Layered Over Hero Bottom -->
+            <div class="quick-links container">
+                <a href="#" class="quick-link-card">
+                    <div class="icon-wrapper"><i class="ph ph-calendar-check"></i></div>
+                    <span>Calendário Escolar</span>
+                </a>
+                <a href="#" class="quick-link-card">
+                    <div class="icon-wrapper"><i class="ph ph-file-pdf"></i></div>
+                    <span>Diário Oficial e Editais</span>
+                </a>
+                <a href="#" class="quick-link-card">
+                    <div class="icon-wrapper"><i class="ph ph-bowl-food"></i></div>
+                    <span>Cardápio da Merenda</span>
+                </a>
+                <a href="#" class="quick-link-card">
+                    <div class="icon-wrapper"><i class="ph ph-phone"></i></div>
+                    <span>Fale Conosco</span>
+                </a>
+            </div>
+        </section>
+        
+        <!-- Section: Notícias -->
+        <section id="noticias" class="section section-light">
+            <div class="container">
+                <div class="section-header text-center mb-xl">
+                    <span class="badge">Informativos</span>
+                    <h2 class="section-title">Últimas Notícias</h2>
+                    <p class="section-subtitle">Acompanhe as novidades, editais e ações da Secretaria de Educação em nossa rede escolar.</p>
+                </div>
+                
+                <div class="news-grid">
+                    <!-- News Card 1 -->
+                    <article class="news-card">
+                        <div class="news-image">
+                            <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?q=80&w=800&auto=format&fit=crop" alt="Crianças estudando">
+                            <div class="news-category">Ações Pedagógicas</div>
+                        </div>
+                        <div class="news-content">
+                            <time datetime="2024-03-18">18 de Março, 2024</time>
+                            <h3 class="news-title"><a href="#">Novos kits de robótica e tablets são entregues nas escolas</a></h3>
+                            <p class="news-excerpt">Iniciativa da prefeitura promove a inclusão digital e o ensino de tecnologia para alunos do ensino fundamental, impulsionando a criatividade e inovação no interior do município.</p>
+                            <a href="#" class="news-read-more">Leia mais <i class="ph-bold ph-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <!-- News Card 2 -->
+                    <article class="news-card">
+                        <div class="news-image">
+                            <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?q=80&w=800&auto=format&fit=crop" alt="Reunião de professores">
+                            <div class="news-category">Formação Docente</div>
+                        </div>
+                        <div class="news-content">
+                            <time datetime="2024-03-15">15 de Março, 2024</time>
+                            <h3 class="news-title"><a href="#">Encontro de formação continuada reúne dezenas de educadores</a></h3>
+                            <p class="news-excerpt">O seminário focou em novas diretrizes educacionais, ferramentas de suporte socioemocional e uso prático de painéis digitais para apoio nas salas de aula de toda a rede.</p>
+                            <a href="#" class="news-read-more">Leia mais <i class="ph-bold ph-arrow-right"></i></a>
+                        </div>
+                    </article>
+
+                    <!-- News Card 3 -->
+                    <article class="news-card">
+                        <div class="news-image">
+                            <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?q=80&w=800&auto=format&fit=crop" alt="Infraestrutura de quadra">
+                            <div class="news-category">Infraestrutura</div>
+                        </div>
+                        <div class="news-content">
+                            <time datetime="2024-03-10">10 de Março, 2024</time>
+                            <h3 class="news-title"><a href="#">Reformas estruturais nas unidades garantem mais conforto e acessibilidade</a></h3>
+                            <p class="news-excerpt">A atual gestão investiu em obras como novos refeitórios, adaptações de quadras e melhorias elétricas, garantindo as condições para o pleno desenvolvimento escolar.</p>
+                            <a href="#" class="news-read-more">Leia mais <i class="ph-bold ph-arrow-right"></i></a>
+                        </div>
+                    </article>
+                </div>
+                
+                <div class="text-center mt-xl">
+                    <a href="#" class="btn btn-secondary">Acessar Mural de Transparência complet</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section: A Secretaria -->
+        <section id="sobre" class="section section-dark">
+            <div class="container config-flex">
+                <div class="about-content">
+                    <span class="badge badge-light">Nossa Missão</span>
+                    <h2 class="section-title text-light">Educação pública mais inclusiva, moderna e transformadora.</h2>
+                    <p class="section-subtitle text-light mb-lg">A Secretaria Municipal de Educação de Barão do Triunfo assumiu o compromisso de garantir o acesso não só às tecnologias atuais mas à valorização do corpo docente nas práticas fundamentais da vida cidadã.</p>
+                    
+                    <ul class="feature-list">
+                        <li>
+                            <i class="ph-fill ph-check-circle"></i>
+                            <span>Foco no Desenvolvimento e Pluralidade Cultural</span>
+                        </li>
+                        <li>
+                            <i class="ph-fill ph-check-circle"></i>
+                            <span>Merenda Escolar Panejada com Produtos da Agricultura Familiar</span>
+                        </li>
+                        <li>
+                            <i class="ph-fill ph-check-circle"></i>
+                            <span>Transporte Escolar Gratuito, Integrado e Seguro em todas as comunidades</span>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="about-image-wrapper">
+                    <!-- Beautifully layered placeholder for building/mayor office photo -->
+                    <div class="image-mask">
+                        <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?q=80&w=800&auto=format&fit=crop" alt="Estrutura e alunos">
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <div class="brand-logo footer-logo">
+                    <i class="ph-fill ph-student"></i>
+                </div>
+                <h3 class="footer-title">Secretaria de Educação</h3>
+                <p class="footer-desc">Barão do Triunfo - RS</p>
+                <div class="social-links mt-md">
+                    <a href="#" aria-label="Facebook"><i class="ph-fill ph-facebook-logo"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="ph-fill ph-instagram-logo"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="ph-fill ph-youtube-logo"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h4>Acesso Rápido</h4>
+                <ul>
+                    <li><a href="#">Início</a></li>
+                    <li><a href="#">Rede Escolar</a></li>
+                    <li><a href="#">Quadro de Horários</a></li>
+                    <li><a href="#">Editais e Concursos</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links">
+                <h4>Serviços</h4>
+                <ul>
+                    <li><a href="#">Portal do Aluno</a></li>
+                    <li><a href="#">Portal do Professor</a></li>
+                    <li><a href="#">Cardápio da Merenda</a></li>
+                    <li><a href="#">Transporte Escolar</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h4>Atendimento</h4>
+                <ul class="contact-list">
+                    <li>
+                        <i class="ph-fill ph-map-pin"></i>
+                        <span>Rua Central, Centro - Barão do Triunfo, RS</span>
+                    </li>
+                    <li>
+                        <i class="ph-fill ph-phone"></i>
+                        <span>(51) 3650-xxxx</span>
+                    </li>
+                    <li>
+                        <i class="ph-fill ph-envelope-simple"></i>
+                        <span>educacao@baraodotriunfo.rs.gov.br</span>
+                    </li>
+                    <li>
+                        <i class="ph-fill ph-clock"></i>
+                        <span>Seg a Sex: 08:00 às 17:00</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2024 Prefeitura de Barão do Triunfo. Todos os direitos reservados. <span>Desenvolvido com excelência técnica.</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Interactive Scripts -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
